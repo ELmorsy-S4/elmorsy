@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>وش البلد سوبر ماركت - أرقام الدفع</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Cairo', sans-serif;
+    background: #f0f7f1;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px 20px;
+  }
+
+  .page {
+    background: white;
+    width: 100%;
+    max-width: 750px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(45,122,58,0.15);
+  }
+
+  /* ── PRODUCTS STRIP ── */
+  .products-strip {
+    background: #e8f5ea;
+    padding: 14px 20px;
+    text-align: center;
+    font-size: 26px;
+    letter-spacing: 6px;
+    border-bottom: 3px dashed #a5d6a7;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    background: linear-gradient(135deg, #1a4d23 0%, #2d7a3a 50%, #388e3c 100%);
+    padding: 36px 30px 28px;
+    text-align: center;
+    position: relative;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #c8960c, #f0c040, #c8960c);
+  }
+  .store-emoji { font-size: 42px; display: block; margin-bottom: 8px; }
+  .store-name-ar {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 52px;
+    font-weight: 900;
+    color: white;
+    letter-spacing: 2px;
+    text-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    line-height: 1.1;
+  }
+  .store-name-en {
+    font-size: 14px;
+    color: #b9dbbf;
+    letter-spacing: 4px;
+    margin-top: 6px;
+    font-weight: 400;
+  }
+  .subtitle {
+    margin-top: 16px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #f0c040;
+    letter-spacing: 1px;
+  }
+
+  /* ── GOLD DIVIDER ── */
+  .gold-divider {
+    height: 4px;
+    background: linear-gradient(90deg, transparent, #c8960c, #f0c040, #c8960c, transparent);
+  }
+
+  /* ── MAIN NUMBER CARD ── */
+  .main-number-section {
+    padding: 28px 30px;
+    text-align: center;
+  }
+  .main-number-label {
+    font-size: 18px;
+    color: #1a4d23;
+    font-weight: 700;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .main-number-card {
+    background: linear-gradient(135deg, #e8f5ea, #f1f8e9);
+    border: 3px solid #2d7a3a;
+    border-radius: 16px;
+    padding: 24px 30px;
+    display: inline-block;
+    min-width: 320px;
+  }
+  .main-number {
+    font-family: 'Courier New', monospace;
+    font-size: 46px;
+    font-weight: 900;
+    color: #2d7a3a;
+    letter-spacing: 4px;
+    direction: ltr;
+  }
+
+  /* ── PAYMENT TABLE ── */
+  .payment-section {
+    padding: 0 30px 28px;
+  }
+  .section-title {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    color: #1a4d23;
+    margin-bottom: 16px;
+  }
+  .payment-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 2px solid #2d7a3a;
+  }
+  .payment-table thead tr {
+    background: #2d7a3a;
+  }
+  .payment-table thead th {
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 14px 20px;
+    text-align: center;
+  }
+  .payment-table tbody tr:nth-child(odd) {
+    background: #f1f8f2;
+  }
+  .payment-table tbody tr:nth-child(even) {
+    background: white;
+  }
+  .payment-table td {
+    padding: 12px 20px;
+    text-align: center;
+    border-bottom: 1px solid #c8e6c9;
+  }
+  .method-cell {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a4d23;
+  }
+  .numbers-cell {
+    direction: ltr;
+  }
+  .number-pill {
+    display: inline-block;
+    font-family: 'Courier New', monospace;
+    font-size: 15px;
+    font-weight: 700;
+    color: #2d7a3a;
+    background: #e8f5ea;
+    border: 1px solid #a5d6a7;
+    border-radius: 8px;
+    padding: 4px 12px;
+    margin: 3px 4px;
+    letter-spacing: 1px;
+  }
+
+  /* ── PRODUCTS GRID ── */
+  .products-section {
+    padding: 24px 30px;
+  }
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* تم التعديل لتناسب 5 منتجات */
+    gap: 15px;
+  }
+  .product-card {
+    background: #f1f8f2;
+    border: 2px solid #a5d6a7;
+    border-radius: 12px;
+    padding: 14px 8px 10px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(45,122,58,0.2);
+  }
+  .product-emoji { font-size: 32px; display: block; margin-bottom: 6px; }
+  .product-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #1a4d23;
+    line-height: 1.3;
+  }
+
+  /* ── FOOTER ── */
+  .footer-thanks {
+    background: #fffde7;
+    border-top: 3px solid #c8960c;
+    padding: 20px 30px;
+    text-align: center;
+  }
+  .thanks-text {
+    font-size: 20px;
+    font-weight: 700;
+    color: #c8960c;
+  }
+  .thanks-sub {
+    font-size: 15px;
+    color: #7a6000;
+    margin-top: 4px;
+  }
+  .footer-bar {
+    background: #1a4d23;
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 13px;
+    color: #81c784;
+    letter-spacing: 1px;
+    direction: ltr;
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .page { box-shadow: none; border-radius: 0; max-width: 100%; }
+    .product-card:hover { transform: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="products-strip">
+    🛒 🥤 🧃 🥫 🍦 🛒 🥤 🧃 🥫 🍦 🛒 🥤
+  </div>
+
+  <div class="header">
+    <span class="store-emoji">🛒</span>
+    <div class="store-name-ar">وش البلد</div>
+    <div class="store-name-en">WESH EL-BALAD SUPERMARKET</div>
+    <div class="subtitle">📞 أرقام الدفع والتواصل</div>
+  </div>
+
+  <div class="gold-divider"></div>
+
+  <div class="main-number-section">
+    <div class="main-number-label">📱 الرقم الرئيسي للدفع</div>
+    <div class="main-number-card">
+      <div class="main-number">01019315904</div>
+    </div>
+  </div>
+
+  <div class="gold-divider"></div>
+
+  <div class="payment-section" style="padding-top:24px">
+    <div class="section-title">طرق الدفع المتاحة</div>
+    <table class="payment-table">
+      <thead>
+        <tr>
+          <th>طريقة الدفع</th>
+          <th>الأرقام</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="method-cell">📱 فودافون كاش</td>
+          <td class="numbers-cell">
+            <span class="number-pill">01019315904</span>
+            <span class="number-pill">01029247805</span>
+            <span class="number-pill">01098210049</span>
+            <span class="number-pill">01040595583</span>
+            <span class="number-pill">01015540661</span>
+            <span class="number-pill">01027108663</span>
+            <span class="number-pill">01069060166</span>
+          </td>
+        </tr>
+        <tr>
+          <td class="method-cell">💳 إنستاباي</td>
+          <td class="numbers-cell">
+            <span class="number-pill">01019315904</span>
+          </td>
+        </tr>
+        <tr>
+          <td class="method-cell">📞 واتساب / اتصال</td>
+          <td class="numbers-cell">
+            <span class="number-pill">01019315904</span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="gold-divider"></div>
+
+  <div class="products-section">
+    <div class="section-title">منتجاتنا</div>
+    <div class="products-grid">
+      <div class="product-card"><span class="product-emoji">🛒</span><div class="product-label">مواد غذائية</div></div>
+      <div class="product-card"><span class="product-emoji">🥤</span><div class="product-label">مشروبات غازية</div></div>
+      <div class="product-card"><span class="product-emoji">🧃</span><div class="product-label">عصائر</div></div>
+      <div class="product-card"><span class="product-emoji">🥫</span><div class="product-label">معلبات</div></div>
+      <div class="product-card"><span class="product-emoji">🍦</span><div class="product-label">آيس كريم</div></div>
+    </div>
+  </div>
+
+  <div class="footer-thanks">
+    <div class="thanks-text">⭐ شكراً لتعاملكم مع وش البلد ⭐</div>
+    <div class="thanks-sub">خدمتكم شرف إلنا</div>
+  </div>
+
+  <div class="footer-bar">وش البلد سوبر ماركت | 01019315904</div>
+
+</div>
+</body>
+</html>
