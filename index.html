@@ -107,6 +107,17 @@
     display: inline-block;
     min-width: 85%;
     max-width: 320px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+  }
+  .main-number-card:hover {
+    background: linear-gradient(135deg, #c8e6c9, #dcedc8);
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(45,122,58,0.3);
+  }
+  .main-number-card:active {
+    transform: scale(0.98);
   }
   .main-number {
     font-family: 'Courier New', monospace;
@@ -168,20 +179,36 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 4px;
+    gap: 8px;
+    padding: 8px;
   }
-  .number-pill {
+  
+  /* ── PHONE NUMBER LINK ── */
+  .phone-link {
     display: inline-block;
     font-family: 'Courier New', monospace;
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 700;
-    color: #2d7a3a;
-    background: #e8f5ea;
-    border: 1px solid #a5d6a7;
-    border-radius: 6px;
-    padding: 3px 8px;
+    color: white;
+    background: linear-gradient(135deg, #2d7a3a, #388e3c);
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
     letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
     word-break: break-word;
+    box-shadow: 0 2px 6px rgba(45,122,58,0.2);
+  }
+  .phone-link:hover {
+    background: linear-gradient(135deg, #1a4d23, #2d7a3a);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(45,122,58,0.3);
+  }
+  .phone-link:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 4px rgba(45,122,58,0.2);
   }
 
   /* ── PRODUCTS GRID ── */
@@ -280,9 +307,9 @@
       font-size: 12px;
     }
     
-    .number-pill {
-      font-size: 10px;
-      padding: 2px 6px;
+    .phone-link {
+      font-size: 12px;
+      padding: 6px 10px;
     }
     
     .payment-table {
@@ -296,6 +323,11 @@
     
     .payment-table td {
       padding: 8px 6px;
+    }
+    
+    .numbers-cell {
+      gap: 6px;
+      padding: 6px;
     }
     
     .products-grid {
@@ -334,9 +366,9 @@
       font-size: 18px;
     }
     
-    .number-pill {
-      font-size: 9px;
-      padding: 2px 4px;
+    .phone-link {
+      font-size: 11px;
+      padding: 5px 8px;
     }
   }
 
@@ -365,9 +397,9 @@
 
   <div class="main-number-section">
     <div class="main-number-label">📱 الرقم الرئيسي للدفع</div>
-    <div class="main-number-card">
+    <a href="tel:01019315904" class="main-number-card">
       <div class="main-number">01019315904</div>
-    </div>
+    </a>
   </div>
 
   <div class="gold-divider"></div>
@@ -385,25 +417,25 @@
         <tr>
           <td class="method-cell">📱 فودافون كاش</td>
           <td class="numbers-cell">
-            <span class="number-pill">01019315904</span>
-            <span class="number-pill">01029247805</span>
-            <span class="number-pill">01098210049</span>
-            <span class="number-pill">01040595583</span>
-            <span class="number-pill">01015540661</span>
-            <span class="number-pill">01027108663</span>
-            <span class="number-pill">01069060166</span>
+            <a href="tel:01019315904" class="phone-link">01019315904</a>
+            <a href="tel:01029247805" class="phone-link">01029247805</a>
+            <a href="tel:01098210049" class="phone-link">01098210049</a>
+            <a href="tel:01040595583" class="phone-link">01040595583</a>
+            <a href="tel:01015540661" class="phone-link">01015540661</a>
+            <a href="tel:01027108663" class="phone-link">01027108663</a>
+            <a href="tel:01069060166" class="phone-link">01069060166</a>
           </td>
         </tr>
         <tr>
           <td class="method-cell">💳 إنستاباي</td>
           <td class="numbers-cell">
-            <span class="number-pill">01019315904</span>
+            <a href="tel:01019315904" class="phone-link">01019315904</a>
           </td>
         </tr>
         <tr>
           <td class="method-cell">📞 واتساب / اتصال</td>
           <td class="numbers-cell">
-            <span class="number-pill">01019315904</span>
+            <a href="tel:01019315904" class="phone-link">01019315904</a>
           </td>
         </tr>
       </tbody>
