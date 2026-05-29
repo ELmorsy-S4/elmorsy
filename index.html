@@ -15,7 +15,7 @@
     display: flex;
     justify-content: center;
     align-items: flex-start;
-    padding: 30px 20px;
+    padding: 15px 10px;
   }
 
   .page {
@@ -30,17 +30,19 @@
   /* ── PRODUCTS STRIP ── */
   .products-strip {
     background: #e8f5ea;
-    padding: 14px 20px;
+    padding: 12px 15px;
     text-align: center;
-    font-size: 26px;
-    letter-spacing: 6px;
+    font-size: 20px;
+    letter-spacing: 3px;
     border-bottom: 3px dashed #a5d6a7;
+    overflow-x: auto;
+    white-space: nowrap;
   }
 
   /* ── HEADER ── */
   .header {
     background: linear-gradient(135deg, #1a4d23 0%, #2d7a3a 50%, #388e3c 100%);
-    padding: 36px 30px 28px;
+    padding: 24px 20px 18px;
     text-align: center;
     position: relative;
   }
@@ -51,26 +53,26 @@
     height: 4px;
     background: linear-gradient(90deg, #c8960c, #f0c040, #c8960c);
   }
-  .store-emoji { font-size: 42px; display: block; margin-bottom: 8px; }
+  .store-emoji { font-size: 36px; display: block; margin-bottom: 6px; }
   .store-name-ar {
     font-family: 'Tajawal', sans-serif;
-    font-size: 52px;
+    font-size: 40px;
     font-weight: 900;
     color: white;
-    letter-spacing: 2px;
+    letter-spacing: 1px;
     text-shadow: 0 3px 10px rgba(0,0,0,0.3);
     line-height: 1.1;
   }
   .store-name-en {
-    font-size: 14px;
+    font-size: 12px;
     color: #b9dbbf;
-    letter-spacing: 4px;
-    margin-top: 6px;
+    letter-spacing: 2px;
+    margin-top: 4px;
     font-weight: 400;
   }
   .subtitle {
-    margin-top: 16px;
-    font-size: 22px;
+    margin-top: 12px;
+    font-size: 18px;
     font-weight: 700;
     color: #f0c040;
     letter-spacing: 1px;
@@ -84,46 +86,48 @@
 
   /* ── MAIN NUMBER CARD ── */
   .main-number-section {
-    padding: 28px 30px;
+    padding: 20px 15px;
     text-align: center;
   }
   .main-number-label {
-    font-size: 18px;
+    font-size: 16px;
     color: #1a4d23;
     font-weight: 700;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
+    gap: 6px;
   }
   .main-number-card {
     background: linear-gradient(135deg, #e8f5ea, #f1f8e9);
     border: 3px solid #2d7a3a;
     border-radius: 16px;
-    padding: 24px 30px;
+    padding: 18px 20px;
     display: inline-block;
-    min-width: 320px;
+    min-width: 85%;
+    max-width: 320px;
   }
   .main-number {
     font-family: 'Courier New', monospace;
-    font-size: 46px;
+    font-size: 32px;
     font-weight: 900;
     color: #2d7a3a;
-    letter-spacing: 4px;
+    letter-spacing: 2px;
     direction: ltr;
+    word-break: break-all;
   }
 
   /* ── PAYMENT TABLE ── */
   .payment-section {
-    padding: 0 30px 28px;
+    padding: 0 15px 20px;
   }
   .section-title {
     text-align: center;
-    font-size: 22px;
+    font-size: 20px;
     font-weight: 700;
     color: #1a4d23;
-    margin-bottom: 16px;
+    margin-bottom: 12px;
   }
   .payment-table {
     width: 100%;
@@ -131,15 +135,16 @@
     border-radius: 12px;
     overflow: hidden;
     border: 2px solid #2d7a3a;
+    font-size: 14px;
   }
   .payment-table thead tr {
     background: #2d7a3a;
   }
   .payment-table thead th {
     color: white;
-    font-size: 16px;
+    font-size: 14px;
     font-weight: 700;
-    padding: 14px 20px;
+    padding: 12px 10px;
     text-align: center;
   }
   .payment-table tbody tr:nth-child(odd) {
@@ -149,86 +154,190 @@
     background: white;
   }
   .payment-table td {
-    padding: 12px 20px;
+    padding: 10px 8px;
     text-align: center;
     border-bottom: 1px solid #c8e6c9;
   }
   .method-cell {
-    font-size: 16px;
+    font-size: 13px;
     font-weight: 700;
     color: #1a4d23;
   }
   .numbers-cell {
     direction: ltr;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
   }
   .number-pill {
     display: inline-block;
     font-family: 'Courier New', monospace;
-    font-size: 15px;
+    font-size: 11px;
     font-weight: 700;
     color: #2d7a3a;
     background: #e8f5ea;
     border: 1px solid #a5d6a7;
-    border-radius: 8px;
-    padding: 4px 12px;
-    margin: 3px 4px;
-    letter-spacing: 1px;
+    border-radius: 6px;
+    padding: 3px 8px;
+    letter-spacing: 0.5px;
+    word-break: break-word;
   }
 
   /* ── PRODUCTS GRID ── */
   .products-section {
-    padding: 24px 30px;
+    padding: 18px 15px;
   }
   .products-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr); /* تم التعديل لتناسب 5 منتجات */
-    gap: 15px;
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    gap: 10px;
   }
   .product-card {
     background: #f1f8f2;
     border: 2px solid #a5d6a7;
     border-radius: 12px;
-    padding: 14px 8px 10px;
+    padding: 10px 6px 8px;
     text-align: center;
     transition: transform 0.2s, box-shadow 0.2s;
   }
   .product-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 6px 16px rgba(45,122,58,0.2);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(45,122,58,0.15);
   }
-  .product-emoji { font-size: 32px; display: block; margin-bottom: 6px; }
+  .product-emoji { font-size: 28px; display: block; margin-bottom: 4px; }
   .product-label {
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 700;
     color: #1a4d23;
-    line-height: 1.3;
+    line-height: 1.2;
   }
 
   /* ── FOOTER ── */
   .footer-thanks {
     background: #fffde7;
     border-top: 3px solid #c8960c;
-    padding: 20px 30px;
+    padding: 16px 15px;
     text-align: center;
   }
   .thanks-text {
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 700;
     color: #c8960c;
   }
   .thanks-sub {
-    font-size: 15px;
+    font-size: 13px;
     color: #7a6000;
     margin-top: 4px;
   }
   .footer-bar {
     background: #1a4d23;
-    padding: 10px 20px;
+    padding: 8px 12px;
     text-align: center;
-    font-size: 13px;
+    font-size: 12px;
     color: #81c784;
-    letter-spacing: 1px;
+    letter-spacing: 0.5px;
     direction: ltr;
+    word-break: break-word;
+  }
+
+  /* ── MOBILE RESPONSIVE ── */
+  @media (max-width: 480px) {
+    body {
+      padding: 8px 5px;
+    }
+    
+    .header {
+      padding: 16px 12px 12px;
+    }
+    
+    .store-name-ar {
+      font-size: 28px;
+      letter-spacing: 0px;
+    }
+    
+    .store-name-en {
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+    
+    .subtitle {
+      font-size: 14px;
+      margin-top: 8px;
+    }
+    
+    .main-number {
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+    
+    .main-number-card {
+      min-width: 90%;
+      padding: 14px 12px;
+    }
+    
+    .method-cell {
+      font-size: 12px;
+    }
+    
+    .number-pill {
+      font-size: 10px;
+      padding: 2px 6px;
+    }
+    
+    .payment-table {
+      font-size: 12px;
+    }
+    
+    .payment-table thead th {
+      font-size: 12px;
+      padding: 10px 6px;
+    }
+    
+    .payment-table td {
+      padding: 8px 6px;
+    }
+    
+    .products-grid {
+      grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+      gap: 8px;
+    }
+    
+    .product-emoji {
+      font-size: 24px;
+    }
+    
+    .product-label {
+      font-size: 10px;
+    }
+    
+    .thanks-text {
+      font-size: 16px;
+    }
+    
+    .thanks-sub {
+      font-size: 12px;
+    }
+    
+    .footer-bar {
+      font-size: 11px;
+      padding: 6px 8px;
+    }
+  }
+
+  @media (max-width: 320px) {
+    .store-name-ar {
+      font-size: 24px;
+    }
+    
+    .main-number {
+      font-size: 18px;
+    }
+    
+    .number-pill {
+      font-size: 9px;
+      padding: 2px 4px;
+    }
   }
 
   @media print {
@@ -263,7 +372,7 @@
 
   <div class="gold-divider"></div>
 
-  <div class="payment-section" style="padding-top:24px">
+  <div class="payment-section" style="padding-top:16px">
     <div class="section-title">طرق الدفع المتاحة</div>
     <table class="payment-table">
       <thead>
